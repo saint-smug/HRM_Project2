@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0f172a;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.panel {
+  @apply rounded-lg border border-steel-200 bg-white shadow-card;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-4 focus-visible:ring-navy-100 focus-visible:ring-offset-2;
+}
+
+.subtle-grid {
+  background-image:
+    linear-gradient(rgba(23, 58, 116, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 58, 116, 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
